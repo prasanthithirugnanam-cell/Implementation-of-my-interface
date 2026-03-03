@@ -1,0 +1,33 @@
+// Step 1: Create an interface
+interface MyInterface {
+    
+    // Abstract method (no body)
+    void display();
+    
+    void showMessage(String message);
+}
+
+// Step 2: Implement the interface in a class
+class MyClass implements MyInterface {
+
+    // Providing implementation for display()
+    public void display() {
+        System.out.println("Display method implemented.");
+    }
+
+    // Providing implementation for showMessage()
+    public void showMessage(String message) {
+        System.out.println("Message: " + message);
+    }
+}
+
+// Step 3: Main class to test
+public class InterfaceDemo {
+    public static void main(String[] args) {
+        
+        MyClass obj = new MyClass();
+        
+        obj.display();
+        obj.showMessage("Hello, Interface!");
+    }
+}
